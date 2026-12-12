@@ -1,31 +1,53 @@
 
 <!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1020,50:312E81,100:2563EB&text=Poorva%20Pandey&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20AI%2FML&descAlignY=60&descSize=16" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B16,45:111B35,100:24164A&height=190&section=header&text=POORVA%20PANDEY&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%20%7C%20%20AI%2FML%20ENTHUSIAST&descSize=15&descColor=67E8F9&descAlignY=67"/>
+
+<br/>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="middle" align="left">
+
+### `> whoami`
+
+# Building beyond the ordinary.
+
+Crafting web applications, exploring AI and turning ideas into practical digital products.
+
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-0D1117?style=flat-square&labelColor=312E81&color=67E8F9"/>
+<img src="https://img.shields.io/badge/EXPLORING-GENERATIVE%20AI-0D1117?style=flat-square&labelColor=312E81&color=C4B5FD"/>
+
+</td>
+
+<td width="42%" valign="middle">
+
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=900&color=67E8F9&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=420&height=190&lines=%E2%97%8F+poorva.dev+%E2%80%94+terminal;%24+building+the+next+project;%24+learning+new+technologies;%24+git+commit+-m+%22keep+growing%22;%E2%9C%93+process+completed"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 <a href="https://github.com/poorvap240">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=8B9CFB&center=true&vCenter=true&width=650&lines=Building+useful+things+with+code.;Exploring+Full+Stack+%26+Generative+AI.;Learning%2C+building+%26+contributing." alt="Typing SVG" />
+<img src="https://img.shields.io/badge/GITHUB-Visit%20Profile-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/poorva-pandey-0464ab317">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+<a href="mailto:pandeypoorva24@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 
-<p>
-  <a href="https://github.com/poorvap240">
-    <img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/poorva-pandey-0464ab317">
-    <img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-  </a>
-  <a href="mailto:pandeypoorva24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-  </a>
-  <a href="https://leetcode.com/u/poorvapandey24/">
-    <img src="https://img.shields.io/badge/LeetCode-0B1020?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
-  </a>
-</p>
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:06B6D4,50:6366F1,100:8B5CF6"/>
 
 </div>
-
 ---
 
 ## 👩🏻‍💻 About Me
@@ -78,7 +100,7 @@ I'm a Computer Science undergraduate at **Birla Institute of Applied Sciences**,
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=poorvap240&bg_color=0d1117&color=79c0ff&line=8b5cf6&point=ffffff&area=true&hide_border=true"
+    src="https://gitshine.com/graph?username=poorvap240&theme=react-dark&hide_border=true&area=true"
     width="100%"
     alt="GitHub Activity Graph"
   />
@@ -104,11 +126,9 @@ I'm a Computer Science undergraduate at **Birla Institute of Applied Sciences**,
 <a href="https://www.linkedin.com/in/poorva-pandey-0464ab317">LinkedIn</a> •
 <a href="https://github.com/poorvap240">GitHub</a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=poorvap240&style=flat-square&color=6366F1&label=PROFILE+VIEWS" />
-
-<br/><br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=poorvap240&label=Profile%20Views&color=8b5cf6&style=flat" alt="Profile Views"/>
+</p>
 
 *Thanks for visiting my profile!*
 
