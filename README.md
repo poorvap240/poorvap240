@@ -77,9 +77,11 @@ I'm a Computer Science undergraduate at **Birla Institute of Applied Sciences**,
 ## 📈 GitHub Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=poorvap240&bg_color=0B1020&color=C9D1D9&line=8B9CFB&point=60A5FA&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
-
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=poorvap240&bg_color=0d1117&color=79c0ff&line=8b5cf6&point=ffffff&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
 </div>
 
 ---
