@@ -1,213 +1,113 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A16,50:064E3B,100:00A878&height=190&section=header&text=POORVA%20PANDEY&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=62&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00D9A0&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Applications;Java+%7C+Full+Stack+Development;Exploring+Artificial+Intelligence;Learning+Generative+AI+%26+LLMs" />
-
-<br/>
-
-<a href="mailto:pandeypoorva24@gmail.com"> <img src="https://img.shields.io/badge/EMAIL-Contact-00A878?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/poorva-pandey-0464ab317"> <img src="https://img.shields.io/badge/LINKEDIN-Connect-00A878?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/poorvap240"> <img src="https://img.shields.io/badge/GITHUB-Follow-00A878?style=flat-square&logo=github&logoColor=white"/></a>
-
-</div>
-
----
-
-<h2 align="center">✦ ABOUT ME</h2>
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
-**Computer Science & Engineering Undergraduate**
-
-B.Tech CSE · 2023–2027
-
-</div>
-
-I'm a Computer Science undergraduate interested in software engineering, web technologies and artificial intelligence.
-
-I enjoy exploring new technologies, solving programming problems and developing my skills through practical learning.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**CURRENT FOCUS**
-
-- Full Stack Development
-- Java Programming
-- Data Structures & Algorithms
-
-</td>
-<td width="50%" valign="top">
-
-**EXPLORING**
-
-- Artificial Intelligence
-- Machine Learning
-- Generative AI & LLMs
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">✦ TECHNOLOGIES & TOOLS</h2>
-
-<div align="center">
-
-**PROGRAMMING**
-
-<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=dark"/>
-
-<br/><br/>
-
-**DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express&theme=dark"/>
-
-<br/><br/>
-
-**DATABASES**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark"/>
-
-<br/><br/>
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
-
-</div>
-
----
-
-<h2 align="center">✦ CORE COMPUTER SCIENCE</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/DSA-183B32?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OOP-183B32?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DBMS-183B32?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OS-183B32?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer_Networks-183B32?style=for-the-badge"/>
-
-</div>
-
----
-
-<h2 align="center">✦ CURRENT LEARNING</h2>
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-<h3>🌐 Full Stack Development</h3>
-
-React · Node.js · Express · Databases
-
-</td>
-<td width="50%" align="center">
-
-<h3>☕ Java Development</h3>
-
-Core Java · OOP · DSA
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-<h3>🤖 AI & Machine Learning</h3>
-
-ML concepts · AI applications
-
-</td>
-<td width="50%" align="center">
-
-<h3>✨ Generative AI</h3>
-
-LLMs · Chatbots · AI applications
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">✦ HACKERRANK ACHIEVEMENT</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/JAVA-3%20STAR%20BADGE-00A878?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-
-<br/><br/>
-
-**Java · HackerRank ⭐⭐⭐**
-
-</div>
-
----
-
-<h2 align="center">✦ GITHUB OVERVIEW</h2>
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg"/>
-<img src="./assets/overview.light.svg" width="100%" alt="GitHub overview statistics"/>
-</picture>
-
-<br/>
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/composition.dark.svg"/>
-<img src="./assets/composition.light.svg" width="100%" alt="GitHub contribution composition"/>
-</picture>
-
-</div>
-
----
-
-<h2 align="center">✦ CONTRIBUTION HISTORY</h2>
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg"/>
-<img src="./assets/lifetime.light.svg" width="100%" alt="Year-wise GitHub contribution history"/>
-</picture>
-
-</div>
-
----
-
-<h2 align="center">✦ LET'S CONNECT</h2>
-
-<div align="center">
-
-<a href="mailto:pandeypoorva24@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/poorva-pandey-0464ab317">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1020,50:312E81,100:2563EB&text=Poorva%20Pandey&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20AI%2FML&descAlignY=60&descSize=16" width="100%" />
 
 <a href="https://github.com/poorvap240">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=8B9CFB&center=true&vCenter=true&width=650&lines=Building+useful+things+with+code.;Exploring+Full+Stack+%26+Generative+AI.;Learning%2C+building+%26+contributing." alt="Typing SVG" />
 </a>
 
-<a href="https://leetcode.com/u/poorvapandey24/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<p>
+  <a href="https://github.com/poorvap240">
+    <img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/poorva-pandey-0464ab317">
+    <img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  </a>
+  <a href="mailto:pandeypoorva24@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  </a>
+  <a href="https://leetcode.com/u/poorvapandey24/">
+    <img src="https://img.shields.io/badge/LeetCode-0B1020?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## 👩🏻‍💻 About Me
+
+I'm a Computer Science undergraduate at **Birla Institute of Applied Sciences**, interested in building practical software solutions and exploring emerging technologies.
+
+- 🎓 B.Tech in Computer Science & Engineering (2023–2027)
+- 💻 Interested in Software Development and Full Stack Engineering
+- 🤖 Exploring Generative AI, LLMs and AI-powered applications
+- 🌱 Continuously improving my problem-solving and development skills
+- 🤝 Interested in open-source collaboration and building meaningful projects
+
+---
+
+## 🛠️ Technologies & Tools
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=java,js,python,cpp,html,css" />
+
+### Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=spring,react,nodejs,express,tailwind" />
+
+### Databases & Tools
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,vscode,postman" />
+
+</div>
+
+---
+
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=poorvap240&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=8B9CFB&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvap240&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=8B9CFB&text_color=C9D1D9" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=poorvap240&theme=tokyonight&hide_border=true&background=0B1020&ring=8B9CFB&fire=60A5FA&currStreakLabel=8B9CFB" width="75%" />
+
+</div>
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=poorvap240&bg_color=0B1020&color=C9D1D9&line=8B9CFB&point=60A5FA&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/poorvap240/poorvap240/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Connect & Build Something!
+
+<a href="mailto:pandeypoorva24@gmail.com">Email</a> •
+<a href="https://www.linkedin.com/in/poorva-pandey-0464ab317">LinkedIn</a> •
+<a href="https://github.com/poorvap240">GitHub</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=poorvap240&style=flat-square&color=6366F1&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
-*Building skills. Solving problems. Creating impact.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A878,50:064E3B,100:071A16&height=110&section=footer" width="100%"/>
+*Thanks for visiting my profile!*
 
 </div>
